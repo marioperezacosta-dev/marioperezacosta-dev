@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">🚀 Mario Pérez Acosta</h1>
-<p align="center"><b>Desarrollador de Aplicaciones Multiplataforma</b> · Sevilla, España</p>
+<p align="center"><b>Desarrollador Full Stack Junior · Java / Spring Boot · Angular / React</b><br/>Sevilla, España</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mario-perez-acosta-0271153a0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
