@@ -16,7 +16,7 @@
 
 ## 👋 Sobre mí
 
-Estudiante de **Desarrollo de Aplicaciones Multiplataforma** con experiencia en prácticas con **Java, Angular y React**. Me centro en backend escalable, bases de datos relacionales, algoritmia y patrones de diseño.
+Estudiante de **Desarrollo de Aplicaciones Multiplataforma** con experiencia en prácticas con **Java, Angular y React**. Manejo de **APIs REST**. Me centro en backend escalable, bases de datos relacionales, algoritmia y patrones de diseño.
 
 - 🔭 **Proyecto destacado:** [HotelManager](https://github.com/marioperezacosta-dev/HotelManager), hecho con **Spring Boot 3, JPA y Thymeleaf**.
 - 🤝 **Trabajo en equipo, responsabilidad y capacidad de decisión** bajo presión (experiencia en atención al cliente).
@@ -44,6 +44,7 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma** con experiencia en 
   <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/APIs_REST-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="APIs REST" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 </p>
 
